@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Disable System Sleep…";
+
+"Could not open Caffeine Sleep Control." = "Could not open Caffeine Sleep Control.";
+
+"Cancel" = "Cancel";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "Could not change the system sleep setting. Check administrator access and try again.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds.";
+
+"Manage Sleep Permission…" = "Manage Sleep Permission…";
+
+"Allow quick sleep toggles?" = "Allow quick sleep toggles?";
+
+"Remove quick toggle access?" = "Remove quick toggle access?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "This removes the permission for this account without changing sleep. The next toggle will require approval.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag.";
+
+"Allow" = "Allow";
+
+"Remove Access" = "Remove Access";
+
+"Could not change quick toggle access." = "Could not change quick toggle access.";

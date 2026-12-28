@@ -10,7 +10,26 @@
 		F23FEFAF2F9623DB00C445B2 /* DZFoundation in Embed Frameworks */ = {isa = PBXBuildFile; productRef = F2634EAA2F375A5200C56D92 /* DZFoundation */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		F26346032F27633300C56D92 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = F26346022F27633300C56D92 /* Sparkle */; };
 		F2634EAB2F375A5200C56D92 /* DZFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = F2634EAA2F375A5200C56D92 /* DZFoundation */; };
+		CC1051EE0000000000000003 /* Caffeine Sleep Control.app in Embed Sleep Control */ = {isa = PBXBuildFile; fileRef = CC1051EE0000000000000002 /* Caffeine Sleep Control.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CC1051FF0000000000000003 /* SleepSwitch.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = CC1051FF0000000000000002 /* SleepSwitch.xpc */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC1051EE0000000000000005 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2F53B9C2EC354AE008A08B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC1051EE0000000000000001;
+			remoteInfo = "Caffeine Sleep Control";
+		};
+		CC1051FF0000000000000005 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2F53B9C2EC354AE008A08B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC1051FF0000000000000001;
+			remoteInfo = "SleepSwitch";
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		F276E3DA2EC4872000C2E16D /* Embed Frameworks */ = {
@@ -24,10 +43,34 @@
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CC1051EE0000000000000004 /* Embed Sleep Control */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Helpers";
+			dstSubfolderSpec = 16;
+			files = (
+				CC1051EE0000000000000003 /* Caffeine Sleep Control.app in Embed Sleep Control */,
+			);
+			name = "Embed Sleep Control";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1051FF0000000000000004 /* Embed XPC Services */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/XPCServices";
+			dstSubfolderSpec = 16;
+			files = (
+				CC1051FF0000000000000003 /* SleepSwitch.xpc in Embed XPC Services */,
+			);
+			name = "Embed XPC Services";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		F2F53BA42EC354AE008A08B6 /* Caffeine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Caffeine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC1051EE0000000000000002 /* Caffeine Sleep Control.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Caffeine Sleep Control.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC1051FF0000000000000002 /* SleepSwitch.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = "SleepSwitch.xpc"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -49,6 +92,21 @@
 			path = Caffeine;
 			sourceTree = "<group>";
 		};
+		CC1051EE0000000000000007 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CC1051EE0000000000000008 /* SleepControl */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SleepControl;
+			sourceTree = "<group>";
+		};
+		CC1051FF0000000000000008 /* SleepSwitch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SleepSwitch;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -61,6 +119,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CC1051EE000000000000000A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1051FF000000000000000A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -68,6 +140,9 @@
 			isa = PBXGroup;
 			children = (
 				F2F53BA62EC354AE008A08B6 /* Caffeine */,
+				CC1051EE0000000000000007 /* Shared */,
+				CC1051EE0000000000000008 /* SleepControl */,
+				CC1051FF0000000000000008 /* SleepSwitch */,
 				F2F53BA52EC354AE008A08B6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -76,6 +151,8 @@
 			isa = PBXGroup;
 			children = (
 				F2F53BA42EC354AE008A08B6 /* Caffeine.app */,
+				CC1051EE0000000000000002 /* Caffeine Sleep Control.app */,
+				CC1051FF0000000000000002 /* SleepSwitch.xpc */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -91,12 +168,17 @@
 				F2F53BA12EC354AE008A08B6 /* Frameworks */,
 				F2F53BA22EC354AE008A08B6 /* Resources */,
 				F276E3DA2EC4872000C2E16D /* Embed Frameworks */,
+				CC1051EE0000000000000004 /* Embed Sleep Control */,
+				CC1051FF0000000000000004 /* Embed XPC Services */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				CC1051EE0000000000000006 /* PBXTargetDependency */,
+				CC1051FF0000000000000006 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
+				CC1051EE0000000000000007 /* Shared */,
 				F2F53BA62EC354AE008A08B6 /* Caffeine */,
 			);
 			name = Caffeine;
@@ -107,6 +189,48 @@
 			productName = Caffeine;
 			productReference = F2F53BA42EC354AE008A08B6 /* Caffeine.app */;
 			productType = "com.apple.product-type.application";
+		};
+		CC1051EE0000000000000001 /* Caffeine Sleep Control */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC1051EE000000000000000C /* Build configuration list for PBXNativeTarget "Caffeine Sleep Control" */;
+			buildPhases = (
+				CC1051EE0000000000000009 /* Sources */,
+				CC1051EE000000000000000A /* Frameworks */,
+				CC1051EE000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CC1051EE0000000000000007 /* Shared */,
+				CC1051EE0000000000000008 /* SleepControl */,
+			);
+			name = "Caffeine Sleep Control";
+			productName = "Caffeine Sleep Control";
+			productReference = CC1051EE0000000000000002 /* Caffeine Sleep Control.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CC1051FF0000000000000001 /* SleepSwitch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC1051FF000000000000000C /* Build configuration list for PBXNativeTarget "SleepSwitch" */;
+			buildPhases = (
+				CC1051FF0000000000000009 /* Sources */,
+				CC1051FF000000000000000A /* Frameworks */,
+				CC1051FF000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CC1051EE0000000000000007 /* Shared */,
+				CC1051FF0000000000000008 /* SleepSwitch */,
+			);
+			name = "SleepSwitch";
+			productName = "SleepSwitch";
+			productReference = CC1051FF0000000000000002 /* SleepSwitch.xpc */;
+			productType = "com.apple.product-type.xpc-service";
 		};
 /* End PBXNativeTarget section */
 
@@ -154,12 +278,28 @@
 			projectRoot = "";
 			targets = (
 				F2F53BA32EC354AE008A08B6 /* Caffeine */,
+				CC1051EE0000000000000001 /* Caffeine Sleep Control */,
+				CC1051FF0000000000000001 /* SleepSwitch */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		F2F53BA22EC354AE008A08B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1051EE000000000000000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1051FF000000000000000B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -176,7 +316,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CC1051EE0000000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1051FF0000000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC1051EE0000000000000006 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC1051EE0000000000000001 /* Caffeine Sleep Control */;
+			targetProxy = CC1051EE0000000000000005 /* PBXContainerItemProxy */;
+		};
+		CC1051FF0000000000000006 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC1051FF0000000000000001 /* SleepSwitch */;
+			targetProxy = CC1051FF0000000000000005 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		F2F53BC32EC354AF008A08B6 /* Debug */ = {
@@ -369,6 +536,80 @@
 			};
 			name = Release;
 		};
+		CC1051EE000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 30;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.6.4;
+				PRODUCT_BUNDLE_IDENTIFIER = net.domzilla.caffeine.SleepControl;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC1051FF000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 30;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SleepSwitch-Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.6.4;
+				PRODUCT_BUNDLE_IDENTIFIER = net.domzilla.caffeine.SleepSwitch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC1051EE000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 30;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.6.4;
+				PRODUCT_BUNDLE_IDENTIFIER = net.domzilla.caffeine.SleepControl;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CC1051FF000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 30;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SleepSwitch-Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.6.4;
+				PRODUCT_BUNDLE_IDENTIFIER = net.domzilla.caffeine.SleepSwitch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -386,6 +627,24 @@
 			buildConfigurations = (
 				F2F53BC62EC354AF008A08B6 /* Debug */,
 				F2F53BC72EC354AF008A08B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC1051EE000000000000000C /* Build configuration list for PBXNativeTarget "Caffeine Sleep Control" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC1051EE000000000000000D /* Debug */,
+				CC1051EE000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC1051FF000000000000000C /* Build configuration list for PBXNativeTarget "SleepSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC1051FF000000000000000D /* Debug */,
+				CC1051FF000000000000000E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
