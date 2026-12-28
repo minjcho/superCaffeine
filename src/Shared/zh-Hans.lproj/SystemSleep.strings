@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "禁用系统睡眠…";
+
+"Could not open Caffeine Sleep Control." = "无法打开 Caffeine Sleep Control。";
+
+"Cancel" = "取消";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "无法更改系统睡眠设置。请检查管理员权限后重试。";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "系统睡眠已禁用。用力点按或按住 ⌥ 点按以允许睡眠。macOS 27 及更高版本也可长按 0.4 秒。";
+
+"Manage Sleep Permission…" = "管理睡眠切换权限…";
+
+"Allow quick sleep toggles?" = "允许快速切换系统睡眠吗？";
+
+"Remove quick toggle access?" = "要移除快速切换权限吗？";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "批准后，以此账户运行的任何应用都能免密码执行以下两条命令。删除 Caffeine 后权限仍然有效。请在删除前通过 Caffeine 菜单移除此权限。";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "将移除此账户的权限，不会更改睡眠设置。下次切换时需要重新批准。";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "退出应用后，睡眠仍处于禁用状态。将 Mac 放入包中前，请允许系统睡眠。";
+
+"Allow" = "允许";
+
+"Remove Access" = "移除权限";
+
+"Could not change quick toggle access." = "无法更改睡眠切换权限。";

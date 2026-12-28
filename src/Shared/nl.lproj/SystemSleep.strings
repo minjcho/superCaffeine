@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Sluimerstand van het systeem uitschakelen…";
+
+"Could not open Caffeine Sleep Control." = "Caffeine Sleep Control kan niet worden geopend.";
+
+"Cancel" = "Annuleer";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "De sluimerinstelling van het systeem kan niet worden gewijzigd. Controleer je beheerdersrechten en probeer het opnieuw.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "Sluimerstand uitgeschakeld. Klik met extra druk of ⌥-klik om deze toe te staan. Vanaf macOS 27 kun je ook 0,4 seconden ingedrukt houden.";
+
+"Manage Sleep Permission…" = "Bevoegdheid voor sluimerstand beheren…";
+
+"Allow quick sleep toggles?" = "Snel wisselen van sluimerstand toestaan?";
+
+"Remove quick toggle access?" = "Bevoegdheid voor snel wisselen intrekken?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "Na goedkeuring kan elke app van deze gebruiker deze twee commando’s zonder wachtwoord uitvoeren. De bevoegdheid blijft ook na het verwijderen van Caffeine gelden. Trek deze in via het menu van Caffeine.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "De bevoegdheid voor deze account wordt ingetrokken zonder de sluimerstand te wijzigen. De volgende wijziging vereist goedkeuring.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "De sluimerstand blijft na afsluiten uitgeschakeld. Schakel deze in voordat je de Mac in een tas stopt.";
+
+"Allow" = "Sta toe";
+
+"Remove Access" = "Trek in";
+
+"Could not change quick toggle access." = "De bevoegdheid voor de sluimerstand kan niet worden gewijzigd.";

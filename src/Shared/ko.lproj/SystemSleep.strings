@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "시스템 잠자기 차단…";
+
+"Could not open Caffeine Sleep Control." = "Caffeine Sleep Control을 열 수 없습니다.";
+
+"Cancel" = "취소";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "시스템 잠자기 설정을 변경할 수 없습니다. 관리자 권한을 확인한 후 다시 시도하세요.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "시스템 잠자기 차단 중입니다. 세게 클릭하거나 ⌥ 클릭하면 차단을 해제합니다. macOS 27 이상에서는 0.4초간 길게 눌러도 됩니다.";
+
+"Manage Sleep Permission…" = "잠자기 전환 권한 관리…";
+
+"Allow quick sleep toggles?" = "인증 없이 잠자기 차단을 켜고 끄도록 허용할까요?";
+
+"Remove quick toggle access?" = "잠자기 전환 권한을 해제할까요?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "한 번 승인하면 이 계정으로 실행되는 다른 앱도 아래 두 명령을 암호 없이 실행할 수 있습니다. Caffeine을 삭제해도 권한이 유지되므로 삭제 전 Caffeine 메뉴에서 권한을 해제하세요.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "현재 잠자기 설정은 그대로 두고 이 계정의 권한만 해제합니다. 다음에 차단을 켜거나 끌 때 다시 승인이 필요합니다.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "잠자기 차단은 앱을 종료해도 유지됩니다. Mac을 가방에 넣기 전에 차단을 해제하세요.";
+
+"Allow" = "허용";
+
+"Remove Access" = "권한 해제";
+
+"Could not change quick toggle access." = "잠자기 전환 권한을 변경할 수 없습니다.";

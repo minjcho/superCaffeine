@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Systemruhezustand deaktivieren…";
+
+"Could not open Caffeine Sleep Control." = "Caffeine Sleep Control konnte nicht geöffnet werden.";
+
+"Cancel" = "Abbrechen";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "Die Einstellung für den Systemruhezustand konnte nicht geändert werden. Prüfe deine Administratorrechte und versuche es erneut.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "Systemruhezustand deaktiviert. Mit kräftigem Klick oder ⌥-Klick wieder zulassen. Ab macOS 27 auch 0,4 Sekunden gedrückt halten.";
+
+"Manage Sleep Permission…" = "Berechtigung für Ruhezustand verwalten…";
+
+"Allow quick sleep toggles?" = "Schnelles Umschalten erlauben?";
+
+"Remove quick toggle access?" = "Berechtigung zum Umschalten entfernen?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "Nach der Freigabe kann jede App in diesem Benutzeraccount die beiden Befehle ohne Passwort ausführen. Die Berechtigung bleibt nach dem Löschen von Caffeine bestehen, bis du sie im Caffeine-Menü entfernst.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "Die Berechtigung für diesen Account wird entfernt. Der Ruhezustand bleibt unverändert. Beim nächsten Umschalten ist wieder eine Freigabe erforderlich.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "Der Ruhezustand bleibt auch nach dem Beenden deaktiviert. Aktiviere ihn, bevor du deinen Mac in eine Tasche steckst.";
+
+"Allow" = "Erlauben";
+
+"Remove Access" = "Berechtigung entfernen";
+
+"Could not change quick toggle access." = "Die Berechtigung für den Ruhezustand konnte nicht geändert werden.";

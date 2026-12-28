@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Отключить режим сна системы…";
+
+"Could not open Caffeine Sleep Control." = "Не удалось открыть Caffeine Sleep Control.";
+
+"Cancel" = "Отменить";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "Не удалось изменить настройку режима сна системы. Проверьте права администратора и повторите попытку.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "Режим сна отключён. Нажмите с усилием или с клавишей ⌥, чтобы разрешить его. В macOS 27 и новее можно удерживать 0,4 с.";
+
+"Manage Sleep Permission…" = "Управление доступом к режиму сна…";
+
+"Allow quick sleep toggles?" = "Разрешить быстрое переключение режима сна?";
+
+"Remove quick toggle access?" = "Отозвать разрешение на переключение?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "После одобрения любое приложение этой учётной записи сможет выполнять эти две команды без пароля. Разрешение останется даже после удаления Caffeine. Отзовите его в меню Caffeine.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "Разрешение для этой учётной записи будет отозвано без изменения режима сна. Для следующего переключения потребуется одобрение.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "Режим сна остаётся отключённым после выхода. Включите его перед тем, как убрать Mac в сумку.";
+
+"Allow" = "Разрешить";
+
+"Remove Access" = "Отозвать доступ";
+
+"Could not change quick toggle access." = "Не удалось изменить разрешение на переключение режима сна.";

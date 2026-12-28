@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Disattiva lo stop del sistema…";
+
+"Could not open Caffeine Sleep Control." = "Impossibile aprire Caffeine Sleep Control.";
+
+"Cancel" = "Annulla";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "Impossibile modificare l’impostazione di stop del sistema. Verifica i privilegi di amministratore e riprova.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "Stop disattivato. Clic deciso o ⌥-clic per riattivarlo. Da macOS 27 puoi anche tenere premuto per 0,4 secondi.";
+
+"Manage Sleep Permission…" = "Gestisci permesso di stop…";
+
+"Allow quick sleep toggles?" = "Consentire la modifica rapida dello stop?";
+
+"Remove quick toggle access?" = "Rimuovere il permesso di modifica rapida?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "Dopo l’approvazione, qualsiasi app eseguita con questo account potrà usare questi due comandi senza password. Il permesso rimane anche eliminando Caffeine. Rimuovilo dal menu di Caffeine.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "Verrà rimosso il permesso per questo account senza modificare lo stop. La prossima modifica richiederà l’approvazione.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "Lo stop rimane disattivato anche dopo la chiusura. Riattivalo prima di mettere il Mac in una borsa.";
+
+"Allow" = "Consenti";
+
+"Remove Access" = "Rimuovi permesso";
+
+"Could not change quick toggle access." = "Impossibile modificare il permesso di stop.";

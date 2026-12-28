@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "Вимкнути режим сну системи…";
+
+"Could not open Caffeine Sleep Control." = "Не вдалося відкрити Caffeine Sleep Control.";
+
+"Cancel" = "Скасувати";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "Не вдалося змінити налаштування режиму сну системи. Перевірте права адміністратора й повторіть спробу.";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "Режим сну вимкнено. Натисніть із зусиллям або з клавішею ⌥, щоб дозволити його. У macOS 27 і новіших можна утримувати 0,4 с.";
+
+"Manage Sleep Permission…" = "Керувати дозволом на зміну режиму сну…";
+
+"Allow quick sleep toggles?" = "Дозволити швидке перемикання режиму сну?";
+
+"Remove quick toggle access?" = "Відкликати дозвіл на перемикання?";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "Після схвалення будь-яка програма цього облікового запису зможе виконувати ці дві команди без пароля. Дозвіл залишиться навіть після видалення Caffeine. Відкличте його в меню Caffeine.";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "Дозвіл цього облікового запису буде відкликано без зміни режиму сну. Наступне перемикання потребуватиме схвалення.";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "Після виходу режим сну залишається вимкненим. Увімкніть його, перш ніж покласти Mac у сумку.";
+
+"Allow" = "Дозволити";
+
+"Remove Access" = "Відкликати дозвіл";
+
+"Could not change quick toggle access." = "Не вдалося змінити дозвіл на перемикання режиму сну.";

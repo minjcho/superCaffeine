@@ -1,0 +1,27 @@
+"Disable System Sleep…" = "システムのスリープを無効にする…";
+
+"Could not open Caffeine Sleep Control." = "Caffeine Sleep Controlを開けませんでした。";
+
+"Cancel" = "キャンセル";
+
+"Could not change the system sleep setting. Check administrator access and try again." = "システムのスリープ設定を変更できませんでした。管理者権限を確認してから、もう一度お試しください。";
+
+"System sleep is disabled. Force click or Option-click to allow it. On macOS 27 or later, you can also hold for 0.4 seconds." = "スリープは無効です。強めのクリックまたは⌥クリックで許可します。macOS 27以降では0.4秒の長押しも使えます。";
+
+"Manage Sleep Permission…" = "スリープ切り替えの権限を管理…";
+
+"Allow quick sleep toggles?" = "スリープのクイック切り替えを許可しますか？";
+
+"Remove quick toggle access?" = "切り替えの権限を取り消しますか？";
+
+"After approval, any app running as this user can run these two commands without a password. Access remains until removed in the Caffeine menu, even if you delete Caffeine." = "承認すると、このアカウントで実行するほかのアプリも次の2つのコマンドをパスワードなしで実行できます。Caffeineを削除しても権限は残ります。削除前にCaffeineのメニューで取り消してください。";
+
+"This removes the permission for this account without changing sleep. The next toggle will require approval." = "現在のスリープ設定は変更せず、このアカウントの権限を取り消します。次回の切り替えには承認が必要です。";
+
+"Sleep stays disabled even after quitting. Allow sleep before putting your Mac in a bag." = "アプリを終了してもスリープは無効のままです。Macをバッグに入れる前にスリープを許可してください。";
+
+"Allow" = "許可";
+
+"Remove Access" = "権限を取り消す";
+
+"Could not change quick toggle access." = "スリープ切り替えの権限を変更できませんでした。";
