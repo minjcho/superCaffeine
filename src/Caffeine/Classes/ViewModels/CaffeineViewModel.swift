@@ -14,7 +14,9 @@ import SwiftUI
 class CaffeineViewModel: ObservableObject {
     // MARK: - Published Properties
 
-    @Published var isActive = false
+    @Published private(set) var mode: CaffeineMode = .off
+    var isActive: Bool { self.mode.isActive }
+    var onSessionEnd: (() -> Void)?
     @Published var timeRemaining: TimeInterval?
     @Published var showPreferences = false
 
@@ -27,10 +29,6 @@ class CaffeineViewModel: ObservableObject {
     // MARK: - Initialization
 
     init() {
-        // Explicitly ensure we start inactive
-        self.isActive = false
-        self.timeRemaining = nil
-
         self.setupObservers()
 
         // Check if we should activate at launch
@@ -46,17 +44,21 @@ class CaffeineViewModel: ObservableObject {
 
     // MARK: - Public Methods
 
-    /// Toggles the active state
-    func toggleActive() {
-        if self.isActive {
+    /// Only change the session after a requested system setting has been verified.
+    /// Switching between the two active modes preserves the current timer.
+    func apply(_ target: CaffeineMode, restoring: Bool = false) {
+        guard self.mode != target else { return }
+        if target == .off {
             self.deactivate()
+        } else if self.isActive {
+            self.mode = target
         } else {
-            self.activate()
+            self.activate(withTimeout: restoring ? 0 : nil, mode: target)
         }
     }
 
     /// Activates Caffeine with optional timeout
-    func activate(withTimeout timeout: TimeInterval? = nil) {
+    func activate(withTimeout timeout: TimeInterval? = nil, mode: CaffeineMode? = nil) {
         // Use default duration if no timeout specified
         let duration: TimeInterval?
         if let timeout {
@@ -78,7 +80,7 @@ class CaffeineViewModel: ObservableObject {
                 repeats: false
             ) { [weak self] _ in
                 DispatchQueue.main.async {
-                    self?.deactivate()
+                    self?.onSessionEnd?()
                 }
             }
 
@@ -107,7 +109,7 @@ class CaffeineViewModel: ObservableObject {
             self.timeRemaining = nil
         }
 
-        self.isActive = true
+        self.mode = mode ?? (self.isActive ? self.mode : .active)
         SleepPreventionManager.shared.preventSleep()
 
         if UserDefaults.standard.bool(forKey: PreferenceKeys.keepAppsActive) {
@@ -119,7 +121,7 @@ class CaffeineViewModel: ObservableObject {
     func deactivate() {
         self.cancelTimers()
         self.timeRemaining = nil
-        self.isActive = false
+        self.mode = .off
         SleepPreventionManager.shared.allowSleep()
         ActivitySimulator.shared.stopMonitoring()
     }
@@ -179,7 +181,7 @@ class CaffeineViewModel: ObservableObject {
             .sink { [weak self] _ in
                 Task { @MainActor in
                     if UserDefaults.standard.bool(forKey: PreferenceKeys.deactivateOnManualSleep) {
-                        self?.deactivate()
+                        self?.onSessionEnd?()
                     }
                 }
             }
@@ -192,7 +194,7 @@ class CaffeineViewModel: ObservableObject {
                 Task { @MainActor in
                     guard let self, let timeoutTimer = self.timeoutTimer else { return }
                     if timeoutTimer.fireDate.timeIntervalSinceNow <= 0 {
-                        self.deactivate()
+                        self.onSessionEnd?()
                     }
                 }
             }
