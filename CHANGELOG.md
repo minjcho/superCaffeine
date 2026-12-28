@@ -9,14 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The cup is empty when off, full when Caffeine is active, and full in color when Caffeine also blocks system sleep.
+- Approve both sleep commands once per account and manage or revoke the permission from the menu bar.
 - VoiceOver support: the menu bar icon announces whether sleep is currently prevented, and the duration menu items announce what they activate.
 
 ### Changed
 
+- Updated Sparkle from 2.8.1 to 2.11.1.
 - Improved Ukrainian translation.
 
 ### Fixed
 
+- Wait for physical button release when macOS 27 sends a menu bar click early. Hold the cup for 0.4 seconds or Option-click if pressure events are unavailable.
 - Timer no longer stays active and shows negative seconds after the Mac sleeps past the activation period.
 
 ## [1.6.3] - 2026-01-26

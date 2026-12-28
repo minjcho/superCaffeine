@@ -23,6 +23,29 @@ Caffeine is intended to be simple, yet powerful. Options you can configure inclu
 
 <img src="https://github.caffeine-app.net/assets/preferences.png" alt="Preferences" width="645"/>
 
+### System sleep
+
+**Force click** or **Option-click** the cup to disable or restore system sleep. On macOS 27 and later the system can deliver a click before it reports any pressure. If a quick force click behaves like a normal click, hold the cup for 0.4 seconds until you feel the feedback. You can also right-click and choose **Disable System Sleep…**.
+
+The cup has three states.
+
+| Cup | Mode | Click | Force click or Option-click |
+| --- | --- | --- | --- |
+| Empty, monochrome | Off | Start Caffeine | Start Caffeine and block system sleep |
+| Full, monochrome | Caffeine | Turn off | Also block system sleep |
+| Full, colored | Caffeine and system sleep blocked | Turn both off | Keep Caffeine on and allow system sleep |
+
+Switching between the two active modes preserves the timer. If the timer expires in combined mode, Caffeine requests normal sleep and ends the session. A failed change keeps the previous state visible.
+
+The first toggle opens Caffeine Sleep Control. Approving the macOS administrator prompt installs a per-user rule in `/private/etc/sudoers.d/caffeine-sleep-<uid>` and completes the requested toggle. Subsequent force clicks switch sleep immediately. Caffeine stores no password. The app's on-demand XPC service runs as the current user and only requests one of these two commands.
+
+- `/usr/bin/pmset -a disablesleep 1` disables sleep.
+- `/usr/bin/pmset -a disablesleep 0` allows sleep.
+
+**Permission scope** — Any process running as that user can invoke those two commands through sudo without a password. The rule persists across restarts and app deletion. Before uninstalling, choose **Manage Sleep Permission… → Remove Access** and approve removal. This only removes the permission. It leaves the current power setting unchanged.
+
+This setting affects both battery and AC power and remains in effect if Caffeine quits. If Caffeine starts with system sleep already blocked, it resumes in combined mode. Allow sleep again before putting your Mac in a bag. If Caffeine is unavailable, you can restore normal sleep in Terminal with `sudo pmset -a disablesleep 0`.
+
 ### FAQ
 
 ##### Is this the same Caffeine that I've used before?
