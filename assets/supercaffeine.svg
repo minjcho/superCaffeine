@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">superCaffeine — Keep your Mac awake</title>
+  <desc id="desc">The menu bar cup is empty when off, full and white when Caffeine is on, and orange when Caffeine also blocks system sleep.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif }
+    .empty, .normal, .pointer, .pulse, .press, .tap, .force { opacity: 0 }
+    .hot, .hotTitle, .active { opacity: 1 }
+    @media (prefers-reduced-motion: no-preference) {
+      /* A click turns both modes off, a second starts Caffeine, and a deep click adds system sleep control. */
+      .hotTitle { animation: combined 12s ease-in-out infinite }
+      .hot { animation: heat 12s ease-in-out infinite }
+      .empty { animation: empty 12s ease-in-out infinite }
+      .normal { animation: runningMode 12s ease-in-out infinite }
+      .active { animation: active 12s ease-in-out infinite }
+      .liquid { animation: pour 12s cubic-bezier(.45,0,.2,1) infinite }
+      .mug { animation: hover 6s ease-in-out infinite }
+      .tap { animation: tapHint 12s ease-in-out infinite }
+      .force { animation: forceHint 12s ease-in-out infinite }
+      .pointer { animation: cursor 12s ease-in-out infinite }
+      .pulse { animation: ripple 12s ease-out infinite }
+      .press { animation: press 12s ease-in-out infinite }
+      .steam { stroke-dasharray: 74 100; animation: rise 3s linear infinite }
+      .wisp { stroke-dasharray: 66 108; animation: rise 4s linear -1s infinite }
+      .bean { animation: drift 6s ease-in-out infinite }
+      .bean2 { animation: drift 6s ease-in-out -3s infinite reverse }
+      .blink { animation: twinkle 3s ease-in-out infinite }
+      .glint { animation: twinkle 4s ease-in-out -2s infinite }
+    }
+    @keyframes heat { 0%,17%,79%,100% { opacity:1 } 22%,74% { opacity:0 } }
+    @keyframes combined { 0%,18%,77%,100% { opacity:1 } 19.5%,75% { opacity:0 } }
+    @keyframes empty { 0%,19.5%,44%,100% { opacity:0 } 21%,42.5% { opacity:1 } }
+    @keyframes runningMode { 0%,44%,75%,100% { opacity:0 } 45.5%,73.5% { opacity:1 } }
+    @keyframes active { 0%,18%,46%,100% { opacity:1 } 21%,43% { opacity:0 } }
+    @keyframes pour {
+      0%,18%,51%,100% { transform:translateY(0);opacity:1 }
+      24%,44% { transform:translateY(211px);opacity:0 }
+      23%,45% { opacity:1 }
+      49% { transform:translateY(-6px) }
+    }
+    @keyframes hover { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-11px)} }
+    @keyframes drift { 0%,100% {transform:translateY(-5px) rotate(-6deg)} 50% {transform:translateY(7px) rotate(8deg)} }
+    @keyframes rise { to {stroke-dashoffset:-174} }
+    @keyframes twinkle { 0%,100% {opacity:.95} 47% {opacity:.25} }
+    @keyframes tapHint {
+      0%,12%,23%,37%,48%,100% {opacity:0;transform:translateY(6px)}
+      15%,20%,40%,45% {opacity:1;transform:translateY(0)}
+    }
+    @keyframes forceHint {
+      0%,64%,80%,100% {opacity:0;transform:translateY(6px)}
+      68%,77% {opacity:1;transform:translateY(0)}
+    }
+    @keyframes cursor {
+      0%,9%,27%,35%,53%,63%,85%,100% {opacity:0;transform:translate(86px,83px)}
+      12%,37%,65% {opacity:1;transform:translate(50px,56px)}
+      16%,20%,41%,45%,69%,76% {opacity:1;transform:translate(10px,9px)}
+      18%,43%,71%,74% {opacity:1;transform:translate(10px,9px) scale(.80)}
+      24%,50%,81% {opacity:1;transform:translate(48px,58px)}
+    }
+    @keyframes ripple {
+      0%,17.8%,42.8%,73.8% {opacity:0;transform:scale(.35)}
+      18%,43%,74% {opacity:1;transform:scale(.42)}
+      23%,48%,80%,100% {opacity:0;transform:scale(1.25)}
+    }
+    @keyframes press { 0%,15%,23%,40%,48%,68%,80%,100% {opacity:0} 18%,43%,71%,75% {opacity:1} }
+  </style>
+  <defs>
+    <clipPath id="banner"><rect width="1280" height="480" rx="32"/></clipPath>
+    <radialGradient id="sky" cx=".78" cy=".5" r=".68">
+      <stop stop-color="#171e56"/><stop offset=".52" stop-color="#121835"/><stop offset="1" stop-color="#090d1a"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#9aeaff"/><stop offset=".21" stop-color="#5095ff"/><stop offset=".52" stop-color="#284df5" stop-opacity=".66"/><stop offset="1" stop-color="#4837ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember">
+      <stop stop-color="#ffcf7a"/><stop offset=".19" stop-color="#ff793f"/><stop offset=".5" stop-color="#fa4525" stop-opacity=".69"/><stop offset="1" stop-color="#ba285a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#020715" stop-opacity=".88"/><stop offset="1" stop-color="#050713" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trail" x2="1" y2=".22">
+      <stop stop-color="#999aff" stop-opacity=".1"/><stop offset=".22" stop-color="#d5d8ff"/><stop offset=".48" stop-color="white"/><stop offset=".8" stop-color="#ffb87c"/><stop offset="1" stop-color="#fff1dc" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="shell">
+      <stop stop-color="#5283ed"/><stop offset=".028" stop-color="#edfaff"/><stop offset=".085" stop-color="#79baff"/><stop offset=".20" stop-color="#3152bc"/><stop offset=".44" stop-color="#122465"/><stop offset=".68" stop-color="#16257b"/><stop offset=".9" stop-color="#4d6df1"/><stop offset=".985" stop-color="#a8edff"/><stop offset="1" stop-color="#386cde"/>
+    </linearGradient>
+    <linearGradient id="handle" x1=".35" y1="0" x2=".7" y2="1">
+      <stop stop-color="#effcff"/><stop offset=".15" stop-color="#77ccff"/><stop offset=".38" stop-color="#455ade"/><stop offset=".65" stop-color="#182677"/><stop offset=".83" stop-color="#689aff"/><stop offset="1" stop-color="#d8faff"/>
+    </linearGradient>
+    <linearGradient id="warmGlass" x1="0" x2="1" y1=".3" y2=".5">
+      <stop stop-color="#f86626"/><stop offset=".04" stop-color="#ffc47d"/><stop offset=".17" stop-color="#ed5624"/><stop offset=".48" stop-color="#a01a1a"/><stop offset=".79" stop-color="#ff4e1f"/><stop offset=".96" stop-color="#ffc580"/><stop offset="1" stop-color="#ff702b"/>
+    </linearGradient>
+    <linearGradient id="coldBrew" x1=".53" y1=".07" x2=".35" y2="1">
+      <stop stop-color="#16234f"/><stop offset=".36" stop-color="#091437"/><stop offset=".72" stop-color="#0d1d4c"/><stop offset=".92" stop-color="#284cc9"/><stop offset="1" stop-color="#6ba0ff"/>
+    </linearGradient>
+    <linearGradient id="hotBrew" x1=".4" y1=".1" x2=".6" y2="1">
+      <stop stop-color="#91200d"/><stop offset=".25" stop-color="#b9200c"/><stop offset=".55" stop-color="#f63d10"/><stop offset=".81" stop-color="#ff7b16"/><stop offset="1" stop-color="#ffdc76"/>
+    </linearGradient>
+    <radialGradient id="coffee" cx=".45" cy=".38" r=".61">
+      <stop stop-color="#1a080f"/><stop offset=".56" stop-color="#391018"/><stop offset=".82" stop-color="#7d2d10"/><stop offset=".95" stop-color="#cd6824"/><stop offset="1" stop-color="#f6bb70"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".19" y2="1">
+      <stop stop-color="#eefaff"/><stop offset=".25" stop-color="#98c6ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".85" stop-color="#91c4ff"/><stop offset="1" stop-color="#e6f8ff"/>
+    </linearGradient>
+    <linearGradient id="warmRim" x2="0" y2="1">
+      <stop stop-color="#fff7dd"/><stop offset=".35" stop-color="#ffad57"/><stop offset=".68" stop-color="#ff882e"/><stop offset="1" stop-color="#ffda88"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop stop-color="#fff" stop-opacity=".07"/><stop offset=".033" stop-color="#fff" stop-opacity=".59"/><stop offset=".08" stop-color="#fff" stop-opacity=".14"/><stop offset=".22" stop-color="white" stop-opacity="0"/><stop offset=".61" stop-color="white" stop-opacity="0"/><stop offset=".86" stop-color="#fff" stop-opacity=".15"/><stop offset=".956" stop-color="white" stop-opacity=".48"/><stop offset="1" stop-color="white" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="1" x2=".15" y2="0">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="#fff6ea"/><stop offset=".6" stop-color="#fff4ec" stop-opacity=".7"/><stop offset="1" stop-color="#e7f5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beanRoast" x1=".15" y1=".1" x2=".8" y2=".92">
+      <stop stop-color="#ffe5ac"/><stop offset=".12" stop-color="#e58a50"/><stop offset=".38" stop-color="#8a391f"/><stop offset=".72" stop-color="#451524"/><stop offset=".88" stop-color="#34132a"/><stop offset="1" stop-color="#d96454"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#ffca66"/><stop offset=".5" stop-color="#ff8c43"/><stop offset="1" stop-color="#ff533a"/>
+    </linearGradient>
+    <linearGradient id="glassBar" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".18"/><stop offset="1" stop-color="#b2cfff" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="super" x2=".7" y2="1">
+      <stop stop-color="#ffe294"/><stop offset=".57" stop-color="#ff985b"/><stop offset="1" stop-color="#ff6853"/>
+    </linearGradient>
+    <path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12" fill="currentColor"/>
+    <g id="bean">
+      <ellipse rx="32" ry="21" fill="url(#beanRoast)" stroke="#ffc894" stroke-opacity=".48" stroke-width="1.4"/>
+      <path d="M-30-1Q-20-20 9-17Q-19-14-30-1" fill="#ffe8c7" opacity=".64"/>
+      <path d="M-31 0C-9 11 5-14 30 0C9-18-10 4-31 0" fill="#35121a"/>
+      <path d="M-31 0C-13 13 7-12 30 0C8-8-15 17-31 0" fill="#ffa66a"/>
+      <path d="M-24 6Q-8 7 2 2Q-17 13-24 6" fill="#e0784f" opacity=".6"/>
+    </g>
+    <path id="bowl" d="M-162 0C-161 68-157 121-132 164C-101 219-54 236 0 236C54 236 101 219 132 164C157 121 161 68 162 0Z"/>
+    <path id="inside" d="M-150 0C-148 69-145 119-120 160C-94 204-45 219 0 219C45 219 94 204 120 160C145 119 148 69 150 0A150 51 0 0 0-150 0Z"/>
+    <clipPath id="liquidClip"><use xlink:href="#inside"/></clipPath>
+    <path id="loop" d="M148 33C195 6 243 28 236 82C231 123 192 153 127 163"/>
+    <path id="bolt" d="M22 73Q27 71 25 77L1 121L35 121Q42 121 37 128L-25 191Q-30 194-28 188L-7 141L-41 141Q-46 140-42 135Z"/>
+    <path id="orbit" d="M-349 0A349 100 0 1 1 349 0A349 100 0 1 1-349 0" fill="none"/>
+    <path id="vapor" d="M-41 8C-8-42-83-50-40-105M5 14C52-47-47-56 15-137M43 10C89-26 16-46 62-94"/>
+
+    <g id="cup" fill="none" stroke="#f7f9ff" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M36 17C45 16 43 29 34 29"/>
+      <path d="M6 20C6 31 11 37.5 21 37.5S36 31 36 20"/>
+      <ellipse cx="21" cy="20" rx="15" ry="6.6"/>
+    </g>
+    <g id="full">
+      <use xlink:href="#cup"/>
+      <ellipse cx="21" cy="20.4" rx="11.4" ry="3.8" fill="#f7f9ff"/>
+      <path d="M13 11C10 7 16 8 13 4M21 10C18 6 24 6 21 2M29 11C26 7 32 8 29 4" fill="none" stroke="#f7f9ff" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+    <g id="cupOrange" fill="none" stroke="url(#orange)" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M36 17C45 16 43 29 34 29"/>
+      <path d="M6 20C6 31 11 37.5 21 37.5S36 31 36 20"/>
+      <ellipse cx="21" cy="20" rx="15" ry="6.6"/>
+    </g>
+    <g id="fullOrange">
+      <use xlink:href="#cupOrange"/>
+      <ellipse cx="21" cy="20.4" rx="11.4" ry="3.8" fill="url(#orange)"/>
+      <path d="M13 11C10 7 16 8 13 4M21 10C18 6 24 6 21 2M29 11C26 7 32 8 29 4" fill="none" stroke="url(#orange)" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#banner)">
+    <!-- Night sky and the two light sources reflected in the cup. -->
+    <rect width="1280" height="480" fill="url(#sky)"/>
+    <ellipse cx="1020" cy="245" rx="540" ry="420" fill="url(#blue)"/>
+    <rect class="empty" width="1280" height="480" fill="url(#sky)" fill-opacity=".62"/>
+    <ellipse class="hot" cx="988" cy="241" rx="518" ry="386" fill="url(#ember)"/>
+    <ellipse cx="941" cy="445" rx="244" ry="25" fill="url(#shadow)"/>
+    <ellipse class="hot" cx="938" cy="439" rx="184" ry="16" fill="url(#ember)" fill-opacity=".71"/>
+    <g transform="translate(963 258) rotate(-18)">
+      <use xlink:href="#orbit" stroke="#9dbaff" stroke-width="1.4" opacity=".48"/>
+      <use xlink:href="#orbit" stroke="#d8efff" stroke-width="1" opacity=".18" transform="scale(1.042 1.18)"/>
+    </g>
+    <g fill="#c0dcff" opacity=".67">
+      <circle cx="55" cy="64" r="1.5"/><circle cx="233" cy="47" r="1"/><circle cx="462" cy="82" r="2"/>
+      <circle cx="83" cy="413" r="1"/><circle cx="334" cy="436" r="1.7"/><circle cx="553" cy="403" r="1.2"/>
+      <circle cx="672" cy="62" r="1.6"/><circle cx="719" cy="153" r="2.1"/><circle cx="616" cy="212" r="1"/>
+      <circle cx="747" cy="408" r="2.2"/><circle cx="680" cy="365" r="1.5"/><circle cx="820" cy="42" r="1.8"/>
+      <circle cx="1251" cy="174" r="1.6"/><circle cx="1123" cy="375" r="1.9"/><circle cx="1226" cy="350" r="1.2"/>
+      <circle cx="1174" cy="39" r="1.4"/><circle cx="1136" cy="77" r="1"/><circle cx="1073" cy="436" r="1"/>
+    </g>
+    <g color="#cfedff" class="blink">
+      <use xlink:href="#star" transform="translate(639 273) scale(.85)"/>
+      <use xlink:href="#star" transform="translate(786 76) scale(.62)"/>
+      <use xlink:href="#star" transform="translate(1236 288) scale(.9)"/>
+    </g>
+    <g color="#ffdea9" class="glint">
+      <use xlink:href="#star" transform="translate(1112 101) scale(1.3)"/>
+      <use xlink:href="#star" transform="translate(711 201) scale(.48)"/>
+      <use xlink:href="#star" transform="translate(815 406) scale(.68)"/>
+    </g>
+    <g transform="translate(710 109) rotate(-35) scale(.82)"><g class="bean"><use xlink:href="#bean"/></g></g>
+    <g transform="translate(1165 364) rotate(32) scale(1.14)"><g class="bean2"><use xlink:href="#bean"/></g></g>
+
+    <!-- The glass follows the outline of the macOS menu bar cup. -->
+    <g transform="translate(934 155) rotate(-8)">
+      <g class="mug">
+        <g fill="none" stroke-linecap="round">
+          <use xlink:href="#loop" stroke="#bbd9ff" stroke-width="45"/>
+          <use xlink:href="#loop" stroke="url(#handle)" stroke-width="42"/>
+          <use class="hot" xlink:href="#loop" stroke="url(#warmRim)" stroke-width="43"/>
+          <use class="hot" xlink:href="#loop" stroke="url(#warmGlass)" stroke-width="37"/>
+          <use xlink:href="#loop" stroke="#fff" stroke-width="17" opacity=".18"/>
+          <path d="M159 14C215-10 251 26 251 66" stroke="#fff" stroke-width="3"/>
+          <path d="M211 118Q185 141 143 144" stroke="#fff9e1" stroke-width="3" opacity=".74"/>
+        </g>
+        <use xlink:href="#bowl" fill="url(#shell)" stroke="#bce4ff" stroke-width="2.5"/>
+        <use class="hot" xlink:href="#bowl" fill="url(#warmGlass)" stroke="#ffcf85" stroke-width="2.5"/>
+        <ellipse rx="162" ry="61" fill="url(#rim)"/>
+        <ellipse class="hot" rx="162" ry="61" fill="url(#warmRim)"/>
+        <use xlink:href="#inside" fill="url(#shell)" opacity=".94"/>
+        <use class="hot" xlink:href="#inside" fill="url(#warmGlass)" fill-opacity=".77"/>
+        <g clip-path="url(#liquidClip)">
+          <ellipse cx="0" cy="167" rx="99" ry="40" fill="#6591fc" stroke="#9bcbff" stroke-width="4" opacity=".36"/>
+          <ellipse cx="0" cy="171" rx="83" ry="30" fill="#132464" opacity=".6"/>
+          <g class="liquid">
+            <rect x="-151" y="12" width="302" height="241" fill="url(#coldBrew)"/>
+            <rect class="hot" x="-151" y="12" width="302" height="241" fill="url(#hotBrew)"/>
+            <g transform="translate(0 12)">
+              <ellipse rx="151" ry="53" fill="url(#coffee)" stroke="#ffda92" stroke-width="2"/>
+              <path d="M-140-6C-100-59 125-53 141-3C130-46-100-39-140-6" fill="#ffcc87"/>
+              <path d="M-125-6C-84-45 80-38 120-8C77-29-65-39-125-6M-128 12C-110 42 33 57 106 26C41 63-110 43-128 12" fill="#df873e" opacity=".72"/>
+              <path d="M-115 7C-95 35 27 33 59 15C38 36-82 39-115 7" fill="#f9a954" opacity=".66"/>
+              <path d="M-90-10C-72-19-22-26 6-19C-36-20-52-17-90-10" fill="#ffddad" opacity=".63"/>
+              <g fill="#ffcd82">
+                <circle cx="-120" cy="-13" r="3"/><circle cx="-112" cy="-17" r="1.5"/><circle cx="-119" cy="-19" r="1"/>
+                <circle cx="113" cy="16" r="3.7"/><circle cx="121" cy="12" r="2"/><circle cx="106" cy="19" r="1.4"/>
+                <circle cx="60" cy="-28" r="2"/><circle cx="67" cy="-27" r="1.2"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <path d="M-162 0C-161 68-157 121-132 164C-101 219-54 236 0 236C54 236 101 219 132 164C157 121 161 68 162 0A162 61 0 0 1-162 0Z" fill="url(#shine)"/>
+        <ellipse rx="161" ry="60.5" fill="none" stroke="#fff" stroke-width="2.5" opacity=".92"/>
+        <ellipse rx="150" ry="51" fill="none" stroke="white" stroke-width="2.6" opacity=".73"/>
+        <path d="M-154-4C-134-75 150-71 155 0C123-67-126-66-154-4" fill="white"/>
+        <path d="M-149 27C-149 97-132 135-116 149Q-134 108-132 39Z" fill="#fff" opacity=".39"/>
+        <path d="M-150 35Q-148 112-118 154" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+        <path d="M146 33Q133 119 112 144Q131 107 129 45Z" fill="white" opacity=".6"/>
+        <path d="M-122 165C-67 248 67 248 123 164C69 258-67 258-122 165" fill="#f4fcff" opacity=".59"/>
+        <g transform="translate(0 12) scale(.90 .92)">
+          <use xlink:href="#bolt" fill="#020a29" opacity=".23" transform="translate(2 5)"/>
+          <use xlink:href="#bolt" fill="#fff" opacity=".44"/>
+          <use class="active" xlink:href="#bolt" fill="#f5fbff"/>
+          <use class="hot" xlink:href="#bolt" fill="#fff9d8" stroke="#fff" stroke-width="1.5"/>
+        </g>
+        <g class="active" fill="none" stroke="url(#mist)" stroke-linecap="round" transform="translate(0 -6) rotate(8)">
+          <use xlink:href="#vapor" stroke-width="13" opacity=".15"/>
+          <use xlink:href="#vapor" stroke-width="4.5" class="steam"/>
+          <use xlink:href="#vapor" stroke-width="2.5" class="wisp" opacity=".56" transform="translate(10 -8) scale(.96 .88)"/>
+        </g>
+        <g class="glint" color="#fff">
+          <use xlink:href="#star" transform="translate(-143 -28) scale(1.45)"/>
+          <use xlink:href="#star" transform="translate(110 44) scale(.84)"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(963 258) rotate(-18)">
+      <path d="M-349 0A349 100 0 0 0 349 0" stroke="url(#trail)" stroke-width="2.5" fill="none"/>
+      <use xlink:href="#star" transform="translate(-235 74) scale(1.12)" color="#fff"/>
+      <use xlink:href="#star" transform="translate(235 74) scale(.95)" color="#ffdea4"/>
+    </g>
+
+    <!-- The icon, caption, and interaction cues share a single timeline. -->
+    <text x="74" y="182" font-size="87" font-weight="735" letter-spacing="-2.65" fill="#fff"><tspan fill="url(#super)" font-style="italic">super</tspan><tspan dx="5">Caffeine</tspan></text>
+    <text x="79" y="242" fill="#d2dbf2" font-size="39" font-weight="435" letter-spacing="-.75">Keep your Mac awake.</text>
+    <g transform="translate(79 298)">
+      <rect width="532" height="76" y="6" rx="23" fill="#010410" opacity=".28"/>
+      <rect width="532" height="76" rx="23" fill="url(#glassBar)" stroke="#bfcdff" stroke-opacity=".31" stroke-width="1.6"/>
+      <g transform="translate(20 14) scale(1.18)">
+        <use xlink:href="#cup"/>
+        <use class="active" xlink:href="#full"/>
+        <use class="hot" xlink:href="#fullOrange"/>
+      </g>
+      <g fill="#f7f9ff" font-size="26" font-weight="550" letter-spacing="-.55">
+        <text class="empty" x="84" y="47">Caffeine off</text>
+        <text class="normal" x="84" y="47">Caffeine on</text>
+        <text class="hotTitle" x="84" y="47">System sleep blocked</text>
+      </g>
+      <path d="M365 21V55" stroke="#c0d7ff" opacity=".3" stroke-width="1.5"/>
+      <g transform="translate(391 26)" stroke="white" stroke-width="4" fill="none">
+        <path d="M0 6Q15-6 30 6M5 12Q15 4 25 12M10 18Q15 14 20 18"/>
+        <path d="M15 23v1" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(438 29)" fill="#fff">
+        <rect width="34" height="18" rx="5" fill="none" stroke="white" stroke-width="2" opacity=".8"/>
+        <rect x="3" y="3" width="28" height="12" rx="2.5"/>
+        <path d="M37 6q5 3 0 6Z"/>
+      </g>
+      <g transform="translate(506 37)" stroke="white" stroke-width="3.4" fill="none">
+        <circle cx="-3" cy="-2" r="9.5"/><path d="M4 5l7 7" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(97 87)" font-size="23" font-weight="600" text-anchor="middle">
+        <g class="tap">
+          <rect width="87" height="39" rx="17" fill="#ecf1ff"/>
+          <text x="43.5" y="27" fill="#121730">Click</text>
+        </g>
+        <g class="force">
+          <rect width="149" height="39" rx="17" fill="url(#super)"/>
+          <text x="74.5" y="27" fill="#251629">Force click</text>
+        </g>
+      </g>
+      <g transform="translate(46 38)">
+        <rect class="press" x="-31" y="-31" width="62" height="62" rx="17" fill="#fff" fill-opacity=".14"/>
+        <circle class="pulse" r="33" stroke="#fff4cd" stroke-width="3" fill="none"/>
+        <path class="pointer" d="M0 0L2 38L12 28L21 46L29 42L20 25L34 24Z" fill="#070914" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
